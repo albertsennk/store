@@ -19,4 +19,6 @@ Rails.application.routes.draw do
   end
 
   resource :unsubscribe, only: [ :show ]
+
+  resources :recipes
 end
